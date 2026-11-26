@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alexia Zoppo · Media Kit Fitness</title>
+<meta name="description" content="Media kit de Alexia Zoppo — 3x triatleta, 3x meia maratonista. Rotina de treinos real para quem trabalha e treina.">
+<meta property="og:title" content="Alexia Zoppo · Media Kit Fitness">
+<meta property="og:description" content="3x triatleta, 3x meia maratonista e mais de 500 mil visualizações em Reels de treino.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  /* ============ EDITE AQUI AS CORES ============ */
+  :root{
+    --ink:#0E1525;      /* azul-noite */
+    --ink-2:#18223A;
+    --paper:#F6F3EE;    /* off-white */
+    --pink:#FF3E8A;     /* rosa trisuit */
+    --lime:#D7FF3A;     /* neon */
+    --sea:#3FC6E8;      /* azul mar aberto */
+    --muted:#8C95AB;
+    --radius:22px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:"Space Grotesk",system-ui,sans-serif;background:var(--ink);color:var(--paper);line-height:1.55;overflow-x:hidden}
+  a{color:inherit}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  .eyebrow{font-family:"JetBrains Mono",monospace;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--lime)}
+  h1,h2,h3{font-family:"Archivo Black",sans-serif;font-weight:400;line-height:1.02;letter-spacing:-.01em}
+  h2{font-size:clamp(2rem,5vw,3.2rem);margin:.4rem 0 1.2rem}
+  section{padding:84px 0}
+
+  /* ---------- NAV ---------- */
+  nav{position:sticky;top:0;z-index:10;background:rgba(14,21,37,.85);backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.06)}
+  nav .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
+  nav .logo{font-family:"Archivo Black";font-size:1.05rem}
+  nav .logo span{color:var(--pink)}
+  nav .links{display:flex;gap:22px;font-size:.9rem}
+  nav .links a{text-decoration:none;opacity:.75}
+  nav .links a:hover{opacity:1;color:var(--lime)}
+  @media(max-width:700px){nav .links{display:none}}
+
+  /* ---------- HERO ---------- */
+  .hero{padding:70px 0 90px}
+  .hero .wrap{display:grid;grid-template-columns:1.25fr 1fr;gap:48px;align-items:center}
+  .hero h1{font-size:clamp(3rem,9vw,6.2rem);margin:14px 0 18px}
+  .hero h1 em{font-style:normal;color:var(--pink)}
+  .hero p.lead{font-size:1.2rem;max-width:540px;opacity:.88}
+  .tags{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 30px}
+  .tag{border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:6px 14px;font-size:.85rem}
+  .btns{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:14px 24px;border-radius:999px;font-weight:700;text-decoration:none;transition:transform .2s}
+  .btn:hover{transform:translateY(-2px)}
+  .btn.primary{background:var(--pink);color:#fff}
+  .btn.ghost{border:1.5px solid var(--paper)}
+
+  /* Número de peito */
+  .bib{background:var(--paper);color:var(--ink);border-radius:18px;padding:26px 26px 22px;position:relative;transform:rotate(2.5deg);box-shadow:0 30px 60px rgba(0,0,0,.45)}
+  .bib::before,.bib::after{content:"";position:absolute;top:14px;width:14px;height:14px;border-radius:50%;background:var(--ink)}
+  .bib::before{left:14px}.bib::after{right:14px}
+  .bib .top{display:flex;justify-content:space-between;font-family:"JetBrains Mono";font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;padding:0 22px}
+  .bib .photo{width:120px;height:120px;border-radius:50%;margin:18px auto 6px;background:linear-gradient(135deg,var(--pink),var(--sea));display:grid;place-items:center;font-family:"Archivo Black";font-size:2.6rem;color:#fff;overflow:hidden;border:4px solid var(--ink)}
+  .bib .photo img{width:100%;height:100%;object-fit:cover}
+  .bib .num{font-family:"Archivo Black";font-size:clamp(3.6rem,10vw,5.4rem);text-align:center;line-height:1;margin-top:6px;letter-spacing:-.03em}
+  .bib .num small{display:block;font-family:"JetBrains Mono";font-size:.72rem;letter-spacing:.16em;margin-top:8px}
+  .bib .stripe{margin-top:16px;background:var(--pink);color:#fff;text-align:center;border-radius:10px;padding:8px;font-family:"Archivo Black";letter-spacing:.06em}
+  .bib .handle{text-align:center;margin-top:12px;font-family:"JetBrains Mono";font-size:.85rem}
+  @media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.bib{max-width:360px;margin:20px auto 0}}
+
+  /* ---------- MEDALHAS ---------- */
+  .medals{background:var(--ink-2);padding:40px 0}
+  .medals .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;text-align:center}
+  .medal .big{font-family:"Archivo Black";font-size:clamp(2.6rem,7vw,4rem);color:var(--lime);line-height:1}
+  .medal .lbl{font-size:.95rem;opacity:.85;margin-top:6px}
+  @media(max-width:600px){.medals .wrap{grid-template-columns:1fr;gap:26px}}
+
+  /* ---------- NÚMEROS ---------- */
+  .splits{background:var(--paper);color:var(--ink)}
+  .splits .eyebrow{color:var(--pink)}
+  .grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  @media(max-width:860px){.grid4{grid-template-columns:repeat(2,1fr)}}
+  .stat{background:#fff;border-radius:var(--radius);padding:24px;border:1px solid rgba(14,21,37,.08)}
+  .stat .lbl{font-family:"JetBrains Mono";font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:#69728A}
+  .stat .val{font-family:"Archivo Black";font-size:clamp(2rem,4.5vw,2.8rem);margin:10px 0 4px}
+  .stat .sub{font-size:.88rem;color:#4A5268}
+  .stat.hl{background:var(--ink);color:var(--paper)}
+  .stat.hl .lbl{color:var(--lime)} .stat.hl .sub{color:#B9C0D0}
+  .chart{margin-top:40px;background:#fff;border-radius:var(--radius);padding:28px;border:1px solid rgba(14,21,37,.08)}
+  .chart h3{font-size:1.3rem;margin-bottom:4px}
+  .chart .note{font-size:.88rem;color:#69728A;margin-bottom:22px}
+  .bar{display:grid;grid-template-columns:minmax(140px,1.2fr) 3fr auto;gap:14px;align-items:center;margin:14px 0}
+  .bar .name{font-size:.92rem;font-weight:500}
+  .bar .track{height:16px;background:#EFEBE4;border-radius:999px;overflow:hidden}
+  .bar .fill{height:100%;width:0;min-width:6px;border-radius:999px;background:var(--pink);transition:width 1.4s cubic-bezier(.2,.8,.2,1)}
+  .bar:nth-child(even) .fill{background:var(--ink)}
+  .bar .v{font-family:"JetBrains Mono";font-weight:700;font-size:.9rem;min-width:70px;text-align:right}
+  @media(max-width:600px){.bar{grid-template-columns:1fr auto}.bar .track{grid-column:1/-1;order:3}}
+
+  /* ---------- SOBRE ---------- */
+  .about .wrap{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+  @media(max-width:860px){.about .wrap{grid-template-columns:1fr}}
+  .about p{font-size:1.08rem;opacity:.9;margin-bottom:14px}
+  .about strong{color:var(--lime);font-weight:700}
+  .timeline{border-left:2px dashed rgba(255,255,255,.2);padding-left:24px}
+  .tl{position:relative;margin-bottom:26px}
+  .tl::before{content:"";position:absolute;left:-32px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--sea)}
+  .tl:nth-child(2)::before{background:var(--pink)} .tl:nth-child(3)::before{background:var(--lime)}
+  .tl .t{font-family:"JetBrains Mono";font-size:.75rem;color:var(--muted);letter-spacing:.1em;text-transform:uppercase}
+  .tl h4{font-size:1.15rem;margin:2px 0}
+  .tl p{font-size:.95rem;opacity:.8;margin:0}
+
+  /* ---------- PILARES ---------- */
+  .pillars{background:var(--ink-2)}
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  @media(max-width:860px){.grid3{grid-template-columns:1fr}}
+  .card{background:var(--ink);border:1px solid rgba(255,255,255,.08);border-radius:var(--radius);padding:28px;transition:transform .25s,border-color .25s}
+  .card:hover{transform:translateY(-4px);border-color:var(--pink)}
+  .card .ic{font-size:2rem}
+  .card h3{font-size:1.35rem;margin:14px 0 8px}
+  .card p{opacity:.8;font-size:.96rem}
+  .card .ex{margin-top:14px;font-family:"JetBrains Mono";font-size:.78rem;color:var(--lime)}
+
+  /* ---------- PARCERIAS ---------- */
+  .wanted{background:var(--lime);color:var(--ink);border-radius:var(--radius);padding:30px;margin-bottom:40px}
+  .wanted h3{font-size:clamp(1.5rem,4vw,2.1rem);margin-bottom:8px}
+  .wanted p{font-size:1.05rem}
+  .formats .list{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+  @media(max-width:700px){.formats .list{grid-template-columns:1fr}}
+  .fmt{display:flex;gap:16px;padding:22px;border-radius:var(--radius);background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08)}
+  .fmt .n{font-family:"Archivo Black";color:var(--pink);font-size:1.4rem;min-width:36px}
+  .fmt h4{font-size:1.08rem;margin-bottom:4px}
+  .fmt p{font-size:.92rem;opacity:.78}
+  .fit{margin-top:40px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+  .fit .tag{background:rgba(215,255,58,.1);border-color:rgba(215,255,58,.35);color:var(--lime)}
+
+  /* ---------- CONTATO ---------- */
+  .contact{background:var(--pink);color:#fff;text-align:center;position:relative;overflow:hidden}
+  .contact h2{font-size:clamp(2.4rem,7vw,4.6rem)}
+  .contact p{font-size:1.15rem;max-width:560px;margin:0 auto 30px;opacity:.95}
+  .contact .btn.primary{background:var(--ink)}
+  .contact .btn.ghost{border-color:#fff}
+  .contact .btns{justify-content:center}
+  .finish{position:absolute;top:0;left:0;right:0;height:22px;background:repeating-linear-gradient(90deg,#fff 0 22px,var(--ink) 22px 44px)}
+  .finish::after{content:"";position:absolute;inset:11px 0 0;background:repeating-linear-gradient(90deg,var(--ink) 0 22px,#fff 22px 44px)}
+  footer{padding:28px 0;text-align:center;font-size:.85rem;color:var(--muted)}
+
+  .rv{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s}
+  .rv.in{opacity:1;transform:none}
+  @media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.bar .fill{transition:none}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <div class="logo">alexia<span>.</span>zoppo</div>
+    <div class="links">
+      <a href="#numeros">Números</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#conteudo">Conteúdo</a>
+      <a href="#parcerias">Parcerias</a>
+      <a href="#contato">Contato</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ============ HERO ============ -->
+<header class="hero">
+  <div class="wrap">
+    <div class="rv">
+      <div class="eyebrow">// media kit fitness · 2026</div>
+      <h1>Treino real.<br>Rotina <em>real</em>.<br>Linha de chegada.</h1>
+      <p class="lead">Sou a Alexia: 3x triatleta, 3x meia maratonista e atleta amadora com emprego em tempo integral. No Instagram, compartilho minha rotina de treinos — natação, bike, corrida e força — e mostro que dá para encaixar o esporte na vida real.</p>
+      <div class="tags">
+        <span class="tag">🏊‍♀️🚴‍♀️🏃‍♀️ Triathlon</span>
+        <span class="tag">🏅 Meia maratona</span>
+        <span class="tag">🏋️‍♀️ Rotina de treinos</span>
+        <span class="tag">⏰ Treino + trabalho</span>
+      </div>
+      <div class="btns">
+        <a class="btn primary" href="#contato">Quero fazer parceria →</a>
+        <a class="btn ghost" href="https://instagram.com/daily_alexiazoppo" target="_blank" rel="noopener">@daily_alexiazoppo</a>
+      </div>
+    </div>
+
+    <div class="bib rv" aria-label="Número de peito com estatística de visualizações">
+      <div class="top"><span>Esporte & Rotina</span><span>2026</span></div>
+      <!-- FOTO: coloque um arquivo chamado foto.jpg na mesma pasta do site -->
+      <div class="photo"><img src="foto.jpg" alt="Alexia Zoppo" onerror="this.remove()">AZ</div>
+      <div class="num">+<span class="count" data-to="500">500</span> mil<small>VIEWS EM REELS DE TREINO</small></div>
+      <div class="stripe">ATLETA AMADORA</div>
+      <div class="handle">@daily_alexiazoppo</div>
+    </div>
+  </div>
+</header>
+
+<!-- ============ MEDALHAS ============ -->
+<div class="medals">
+  <div class="wrap">
+    <div class="medal rv"><div class="big">3×</div><div class="lbl">triathlons completados</div></div>
+    <div class="medal rv"><div class="big">3×</div><div class="lbl">meias maratonas (21 km)</div></div>
+    <div class="medal rv"><div class="big">+8 mil</div><div class="lbl">seguidores engajados</div></div>
+  </div>
+</div>
+
+<!-- ============ NÚMEROS ============ -->
+<section class="splits" id="numeros">
+  <div class="wrap">
+    <div class="eyebrow rv">// splits da prova</div>
+    <h2 class="rv">Meus Reels de treino<br>vão longe.</h2>
+
+    <!-- Atualize os números aqui sempre que quiser -->
+    <div class="grid4">
+      <div class="stat hl rv">
+        <div class="lbl">Reels de treino</div>
+        <div class="val">+<span class="count" data-to="500">500</span> mil</div>
+        <div class="sub">visualizações somadas</div>
+      </div>
+      <div class="stat rv">
+        <div class="lbl">Reel mais visto</div>
+        <div class="val"><span class="count" data-to="425">425</span> mil</div>
+        <div class="sub">pedalando no home office</div>
+      </div>
+      <div class="stat rv">
+        <div class="lbl">Últimos 30 dias</div>
+        <div class="val"><span class="count" data-to="55" data-dec="55.1">55,1</span> mil</div>
+        <div class="sub">visualizações no perfil</div>
+      </div>
+      <div class="stat rv">
+        <div class="lbl">Alcance</div>
+        <div class="val"><span class="count" data-to="50">50</span>×</div>
+        <div class="sub">o nº de seguidores no Reel campeão</div>
+      </div>
+    </div>
+
+    <div class="chart rv">
+      <h3>Reels de treino em destaque</h3>
+      <p class="note">Visualizações por vídeo — o conteúdo chega muito além de quem já me segue.</p>
+      <div class="bars">
+        <div class="bar"><span class="name">Bike no home office</span><div class="track"><div class="fill" data-w="100"></div></div><span class="v">425 mil</span></div>
+        <div class="bar"><span class="name">Treino de bike em casa</span><div class="track"><div class="fill" data-w="17.6"></div></div><span class="v">74,7 mil</span></div>
+        <div class="bar"><span class="name">Dicas para pedalar em casa</span><div class="track"><div class="fill" data-w="3.7"></div></div><span class="v">15,7 mil</span></div>
+        <div class="bar"><span class="name">Pós-treino na academia</span><div class="track"><div class="fill" data-w="1.1"></div></div><span class="v">4,6 mil</span></div>
+        <div class="bar"><span class="name">Natação em mar aberto</span><div class="track"><div class="fill" data-w="0.9"></div></div><span class="v">3,6 mil</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SOBRE ============ -->
+<section class="about" id="sobre">
+  <div class="wrap">
+    <div class="rv">
+      <div class="eyebrow">// sobre mim</div>
+      <h2>Uma atleta amadora<br>como o seu cliente.</h2>
+      <p>Não sou atleta profissional — e esse é justamente o ponto. Meu público se enxerga em mim: gente com <strong>trabalho, prazos e pouco tempo</strong> que decidiu treinar mesmo assim.</p>
+      <p>Mostro o treino de verdade: o despertador cedo, a bike no meio do expediente, a natação no mar, o pós-prova. É aí que a sua marca aparece — <strong>sendo usada de verdade</strong>, por alguém em quem a audiência confia.</p>
+    </div>
+    <div class="timeline rv">
+      <div class="tl"><div class="t">Swim</div><h4>Natação em mar aberto</h4><p>Treinos e provas no mar, com toda a emoção (e o frio) que vem junto.</p></div>
+      <div class="tl"><div class="t">Bike</div><h4>Pedal em casa e na estrada</h4><p>Rolo no home office, dicas de treino e a bike como parte da rotina.</p></div>
+      <div class="tl"><div class="t">Run</div><h4>3 meias maratonas</h4><p>Corrida, tênis, preparação e a sensação de cruzar a linha de chegada.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PILARES ============ -->
+<section class="pillars" id="conteudo">
+  <div class="wrap">
+    <div class="eyebrow rv">// o que eu compartilho</div>
+    <h2 class="rv">Minha rotina de treinos,<br>sem filtro.</h2>
+    <div class="grid3">
+      <div class="card rv"><div class="ic">⏰</div><h3>Treino + trabalho</h3><p>Como encaixo natação, bike, corrida e força numa rotina de quem trabalha em tempo integral.</p><div class="ex">ex.: bike no home office → 425 mil views</div></div>
+      <div class="card rv"><div class="ic">🏁</div><h3>Provas & bastidores</h3><p>Preparação, dia de prova, conquistas e aprendizados de triathlons e meias maratonas.</p><div class="ex">ex.: Triathlon Report</div></div>
+      <div class="card rv"><div class="ic">🎒</div><h3>Equipamentos & dicas</h3><p>Tênis, roupas, nutrição e acessórios testados no treino — com opinião honesta.</p><div class="ex">ex.: dicas para pedalar em casa</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PARCERIAS ============ -->
+<section class="formats" id="parcerias">
+  <div class="wrap">
+    <div class="wanted rv">
+      <div class="eyebrow" style="color:var(--ink)">// procuram-se parceiros</div>
+      <h3>Estou em busca de marcas que queiram treinar comigo.</h3>
+      <p>Se a sua empresa quer falar com um público ativo, que corre, pedala, nada e investe no próprio esporte, vamos conversar.</p>
+    </div>
+    <div class="eyebrow rv">// formatos de parceria</div>
+    <h2 class="rv">Como sua marca<br>entra no treino.</h2>
+    <div class="list">
+      <div class="fmt rv"><div class="n">01</div><div><h4>Reels integrados</h4><p>Seu produto dentro de um momento real da rotina — no treino, no pós-treino ou na prova.</p></div></div>
+      <div class="fmt rv"><div class="n">02</div><div><h4>Stories + cupom</h4><p>Sequências com link e código de desconto exclusivo, salvos no destaque fixo de cupons do perfil.</p></div></div>
+      <div class="fmt rv"><div class="n">03</div><div><h4>Cobertura de prova</h4><p>Antes, durante e depois de uma competição: o equipamento testado em condições reais.</p></div></div>
+      <div class="fmt rv"><div class="n">04</div><div><h4>Review honesto</h4><p>Uso o produto nos treinos por algumas semanas e conto a experiência de verdade.</p></div></div>
+      <div class="fmt rv"><div class="n">05</div><div><h4>UGC para sua marca</h4><p>Vídeos produzidos por mim para você usar nos seus próprios canais e anúncios.</p></div></div>
+      <div class="fmt rv"><div class="n">06</div><div><h4>Projetos sob medida</h4><p>Séries de treino, desafios, preparação para uma prova-alvo. Vamos desenhar juntos.</p></div></div>
+    </div>
+    <div class="fit rv">
+      <span class="eyebrow" style="margin-right:8px">combina com:</span>
+      <span class="tag">Tênis de corrida</span>
+      <span class="tag">Roupas esportivas</span>
+      <span class="tag">Nutrição & suplementos</span>
+      <span class="tag">Bike & acessórios</span>
+      <span class="tag">Natação</span>
+      <span class="tag">Relógios & wearables</span>
+      <span class="tag">Provas & eventos</span>
+      <span class="tag">Academias & apps de treino</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTATO ============ -->
+<section class="contact" id="contato">
+  <div class="finish"></div>
+  <div class="wrap rv" style="padding-top:30px">
+    <div class="eyebrow" style="color:var(--ink)">// linha de chegada</div>
+    <h2>Bora treinar<br>junto?</h2>
+    <p>Me conta sobre a sua marca e o que você quer alcançar. Respondo com uma proposta pensada para o seu objetivo.</p>
+    <div class="btns">
+      <!-- TROQUE pelo seu e-mail comercial -->
+      <a class="btn primary" href="mailto:SEU-EMAIL@exemplo.com?subject=Parceria%20com%20Alexia%20Zoppo">Enviar e-mail</a>
+      <a class="btn ghost" href="https://instagram.com/daily_alexiazoppo" target="_blank" rel="noopener">Chamar no Instagram</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">Alexia Zoppo · Triathlon, corrida & rotina de treinos · dados atualizados em nov/2026</div>
+</footer>
+
+<script>
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (!e.isIntersecting) return;
+    e.target.classList.add('in');
+    e.target.querySelectorAll('.fill').forEach(f => f.style.width = f.dataset.w + '%');
+    e.target.querySelectorAll('.count').forEach(countUp);
+    io.unobserve(e.target);
+  }), {threshold: .2});
+  document.querySelectorAll('.rv').forEach(el => io.observe(el));
+
+  function countUp(el){
+    if (el.dataset.done) return; el.dataset.done = 1;
+    const to = parseFloat(el.dataset.dec || el.dataset.to), dec = !!el.dataset.dec;
+    const fmt = n => dec ? n.toFixed(1).replace('.', ',') : Math.round(n).toLocaleString('pt-BR');
+    const t0 = performance.now(), dur = 1300;
+    (function step(t){
+      const p = Math.min((t - t0) / dur, 1), e = 1 - Math.pow(1 - p, 3);
+      el.textContent = fmt(to * e);
+      if (p < 1) requestAnimationFrame(step);
+    })(t0);
+  }
+</script>
+</body>
+</html>
